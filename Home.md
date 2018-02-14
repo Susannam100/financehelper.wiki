@@ -1,1 +1,1 @@
-Welcome to the financehelper wiki!
+Siit leiad meie failid, mis tekkisid projekti tegemise käigus.
